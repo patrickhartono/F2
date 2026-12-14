@@ -16,6 +16,8 @@ What role can projected text play when sound, image, and text each follow their 
 
 [![F2 live performance with projected text and procedural visuals. Click to read the paper.](Images/perform/Performance-1.jpg)](https://doi.org/10.1017/S1355771826101605)
 
+*Photograph by Shasha.*
+
 **[Read the article in Organised Sound →](https://doi.org/10.1017/S1355771826101605)**
 
 ## Premiere at Manifold 2.0
