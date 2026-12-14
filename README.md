@@ -24,6 +24,8 @@ I premiered *F2* in July 2025 at **Manifold 2.0**, the Goldsmiths School of Comp
 
 ![The performer at a laptop and microphone beneath a passage of projected text](Images/perform/Performance-2.JPG)
 
+*Photograph by Stathis Doganis.*
+
 ## How the system works
 
 TouchDesigner turns documentary footage into moving point geometry and composites the resulting imagery with timed text. A cue table controls the projected sequence. SuperCollider processes live voice through concatenative synthesis and runs independently of the projection timeline.
@@ -103,3 +105,5 @@ Third-party material, including documentary footage and any photographs owned by
 That evening also became my farewell concert for my friends, colleagues, and students in Computational Arts at Goldsmiths. It was a goodbye I had never planned or imagined. Thank you all for the time we shared and for everything we made and learned together.
 
 ![The performer thanking the audience in front of the projected farewell message](Images/perform/DSCF7591.JPG)
+
+*Photograph by Stathis Doganis.*
